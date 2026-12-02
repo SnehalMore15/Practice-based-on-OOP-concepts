@@ -1,5 +1,22 @@
 package com.PracticeSessionOOP;
 
+//ATM Simulation – Encapsulation
+//
+//Create an ATM class with private variables:
+//- PIN
+//- Balance
+//Implement:
+//- checkPin()
+//- checkBalance()
+//- withdrawMoney()
+//- depositMoney()
+//Requirements:
+//- Allow maximum 3 incorrect PIN attempts.
+//- Use a loop to display the ATM menu.
+//- Use switch for menu selection.
+//- Stop the program when the user selects Exit.
+//- Do not allow withdrawal if the balance is insufficient.
+
 public class ATM {
 
 	private int pin = 1234;
